@@ -1,0 +1,322 @@
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// coverage:ignore-file
+// ignore_for_file: type=lint
+// ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
+
+part of 'character_entity.dart';
+
+// **************************************************************************
+// FreezedGenerator
+// **************************************************************************
+
+// dart format off
+T _$identity<T>(T value) => value;
+/// @nodoc
+mixin _$CharacterEntity {
+
+ int get id; String get name; String get status; String get species; String get type; String get gender; Map<String, dynamic> get origin; Map<String, dynamic> get location; String get image; List<String> get episode; String get url; String get created;
+/// Create a copy of CharacterEntity
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$CharacterEntityCopyWith<CharacterEntity> get copyWith => _$CharacterEntityCopyWithImpl<CharacterEntity>(this as CharacterEntity, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is CharacterEntity&&(identical(other.id, id) || other.id == id)&&(identical(other.name, name) || other.name == name)&&(identical(other.status, status) || other.status == status)&&(identical(other.species, species) || other.species == species)&&(identical(other.type, type) || other.type == type)&&(identical(other.gender, gender) || other.gender == gender)&&const DeepCollectionEquality().equals(other.origin, origin)&&const DeepCollectionEquality().equals(other.location, location)&&(identical(other.image, image) || other.image == image)&&const DeepCollectionEquality().equals(other.episode, episode)&&(identical(other.url, url) || other.url == url)&&(identical(other.created, created) || other.created == created));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,id,name,status,species,type,gender,const DeepCollectionEquality().hash(origin),const DeepCollectionEquality().hash(location),image,const DeepCollectionEquality().hash(episode),url,created);
+
+@override
+String toString() {
+  return 'CharacterEntity(id: $id, name: $name, status: $status, species: $species, type: $type, gender: $gender, origin: $origin, location: $location, image: $image, episode: $episode, url: $url, created: $created)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class $CharacterEntityCopyWith<$Res>  {
+  factory $CharacterEntityCopyWith(CharacterEntity value, $Res Function(CharacterEntity) _then) = _$CharacterEntityCopyWithImpl;
+@useResult
+$Res call({
+ int id, String name, String status, String species, String type, String gender, Map<String, dynamic> origin, Map<String, dynamic> location, String image, List<String> episode, String url, String created
+});
+
+
+
+
+}
+/// @nodoc
+class _$CharacterEntityCopyWithImpl<$Res>
+    implements $CharacterEntityCopyWith<$Res> {
+  _$CharacterEntityCopyWithImpl(this._self, this._then);
+
+  final CharacterEntity _self;
+  final $Res Function(CharacterEntity) _then;
+
+/// Create a copy of CharacterEntity
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? name = null,Object? status = null,Object? species = null,Object? type = null,Object? gender = null,Object? origin = null,Object? location = null,Object? image = null,Object? episode = null,Object? url = null,Object? created = null,}) {
+  return _then(_self.copyWith(
+id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as int,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
+as String,status: null == status ? _self.status : status // ignore: cast_nullable_to_non_nullable
+as String,species: null == species ? _self.species : species // ignore: cast_nullable_to_non_nullable
+as String,type: null == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
+as String,gender: null == gender ? _self.gender : gender // ignore: cast_nullable_to_non_nullable
+as String,origin: null == origin ? _self.origin : origin // ignore: cast_nullable_to_non_nullable
+as Map<String, dynamic>,location: null == location ? _self.location : location // ignore: cast_nullable_to_non_nullable
+as Map<String, dynamic>,image: null == image ? _self.image : image // ignore: cast_nullable_to_non_nullable
+as String,episode: null == episode ? _self.episode : episode // ignore: cast_nullable_to_non_nullable
+as List<String>,url: null == url ? _self.url : url // ignore: cast_nullable_to_non_nullable
+as String,created: null == created ? _self.created : created // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
+}
+
+}
+
+
+/// Adds pattern-matching-related methods to [CharacterEntity].
+extension CharacterEntityPatterns on CharacterEntity {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _CharacterEntity value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _CharacterEntity() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _CharacterEntity value)  $default,){
+final _that = this;
+switch (_that) {
+case _CharacterEntity():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _CharacterEntity value)?  $default,){
+final _that = this;
+switch (_that) {
+case _CharacterEntity() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( int id,  String name,  String status,  String species,  String type,  String gender,  Map<String, dynamic> origin,  Map<String, dynamic> location,  String image,  List<String> episode,  String url,  String created)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _CharacterEntity() when $default != null:
+return $default(_that.id,_that.name,_that.status,_that.species,_that.type,_that.gender,_that.origin,_that.location,_that.image,_that.episode,_that.url,_that.created);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( int id,  String name,  String status,  String species,  String type,  String gender,  Map<String, dynamic> origin,  Map<String, dynamic> location,  String image,  List<String> episode,  String url,  String created)  $default,) {final _that = this;
+switch (_that) {
+case _CharacterEntity():
+return $default(_that.id,_that.name,_that.status,_that.species,_that.type,_that.gender,_that.origin,_that.location,_that.image,_that.episode,_that.url,_that.created);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( int id,  String name,  String status,  String species,  String type,  String gender,  Map<String, dynamic> origin,  Map<String, dynamic> location,  String image,  List<String> episode,  String url,  String created)?  $default,) {final _that = this;
+switch (_that) {
+case _CharacterEntity() when $default != null:
+return $default(_that.id,_that.name,_that.status,_that.species,_that.type,_that.gender,_that.origin,_that.location,_that.image,_that.episode,_that.url,_that.created);case _:
+  return null;
+
+}
+}
+
+}
+
+/// @nodoc
+
+
+class _CharacterEntity implements CharacterEntity {
+   _CharacterEntity({required this.id, required this.name, required this.status, required this.species, required this.type, required this.gender, required final  Map<String, dynamic> origin, required final  Map<String, dynamic> location, required this.image, required final  List<String> episode, required this.url, required this.created}): _origin = origin,_location = location,_episode = episode;
+  
+
+@override final  int id;
+@override final  String name;
+@override final  String status;
+@override final  String species;
+@override final  String type;
+@override final  String gender;
+ final  Map<String, dynamic> _origin;
+@override Map<String, dynamic> get origin {
+  if (_origin is EqualUnmodifiableMapView) return _origin;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableMapView(_origin);
+}
+
+ final  Map<String, dynamic> _location;
+@override Map<String, dynamic> get location {
+  if (_location is EqualUnmodifiableMapView) return _location;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableMapView(_location);
+}
+
+@override final  String image;
+ final  List<String> _episode;
+@override List<String> get episode {
+  if (_episode is EqualUnmodifiableListView) return _episode;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_episode);
+}
+
+@override final  String url;
+@override final  String created;
+
+/// Create a copy of CharacterEntity
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$CharacterEntityCopyWith<_CharacterEntity> get copyWith => __$CharacterEntityCopyWithImpl<_CharacterEntity>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _CharacterEntity&&(identical(other.id, id) || other.id == id)&&(identical(other.name, name) || other.name == name)&&(identical(other.status, status) || other.status == status)&&(identical(other.species, species) || other.species == species)&&(identical(other.type, type) || other.type == type)&&(identical(other.gender, gender) || other.gender == gender)&&const DeepCollectionEquality().equals(other._origin, _origin)&&const DeepCollectionEquality().equals(other._location, _location)&&(identical(other.image, image) || other.image == image)&&const DeepCollectionEquality().equals(other._episode, _episode)&&(identical(other.url, url) || other.url == url)&&(identical(other.created, created) || other.created == created));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,id,name,status,species,type,gender,const DeepCollectionEquality().hash(_origin),const DeepCollectionEquality().hash(_location),image,const DeepCollectionEquality().hash(_episode),url,created);
+
+@override
+String toString() {
+  return 'CharacterEntity(id: $id, name: $name, status: $status, species: $species, type: $type, gender: $gender, origin: $origin, location: $location, image: $image, episode: $episode, url: $url, created: $created)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$CharacterEntityCopyWith<$Res> implements $CharacterEntityCopyWith<$Res> {
+  factory _$CharacterEntityCopyWith(_CharacterEntity value, $Res Function(_CharacterEntity) _then) = __$CharacterEntityCopyWithImpl;
+@override @useResult
+$Res call({
+ int id, String name, String status, String species, String type, String gender, Map<String, dynamic> origin, Map<String, dynamic> location, String image, List<String> episode, String url, String created
+});
+
+
+
+
+}
+/// @nodoc
+class __$CharacterEntityCopyWithImpl<$Res>
+    implements _$CharacterEntityCopyWith<$Res> {
+  __$CharacterEntityCopyWithImpl(this._self, this._then);
+
+  final _CharacterEntity _self;
+  final $Res Function(_CharacterEntity) _then;
+
+/// Create a copy of CharacterEntity
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? id = null,Object? name = null,Object? status = null,Object? species = null,Object? type = null,Object? gender = null,Object? origin = null,Object? location = null,Object? image = null,Object? episode = null,Object? url = null,Object? created = null,}) {
+  return _then(_CharacterEntity(
+id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as int,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
+as String,status: null == status ? _self.status : status // ignore: cast_nullable_to_non_nullable
+as String,species: null == species ? _self.species : species // ignore: cast_nullable_to_non_nullable
+as String,type: null == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
+as String,gender: null == gender ? _self.gender : gender // ignore: cast_nullable_to_non_nullable
+as String,origin: null == origin ? _self._origin : origin // ignore: cast_nullable_to_non_nullable
+as Map<String, dynamic>,location: null == location ? _self._location : location // ignore: cast_nullable_to_non_nullable
+as Map<String, dynamic>,image: null == image ? _self.image : image // ignore: cast_nullable_to_non_nullable
+as String,episode: null == episode ? _self._episode : episode // ignore: cast_nullable_to_non_nullable
+as List<String>,url: null == url ? _self.url : url // ignore: cast_nullable_to_non_nullable
+as String,created: null == created ? _self.created : created // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
+}
+
+
+}
+
+// dart format on
